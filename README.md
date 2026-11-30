@@ -1,4 +1,4 @@
-**##Hey there! 🤞##**
+**Hey there! 🤞**
 
 I'm Gaurav, an AI learner based in Uttarakhand, India.
 
